@@ -1,0 +1,58 @@
+{
+  "_note": "SAMPLE DATA \u2014 fictional example only. Never report these values as a real business's data.",
+  "business_name_real_world": "SAMPLE \u2014 Brightpath Dental Studio",
+  "business_type": "storefront",
+  "address_shown_publicly": "SAMPLE \u2014 12 Example High Street, Exampletown EX1 2AB",
+  "base_address_if_service_area": "",
+  "service_areas": [],
+  "primary_phone": "SAMPLE \u2014 01632 960 000",
+  "additional_phones": [],
+  "website_url": "https://example.com",
+  "location_page_url": "",
+  "primary_category": "Dentist",
+  "additional_categories": [
+    "Cosmetic dentist"
+  ],
+  "regular_hours": {
+    "mon": "09:00-17:30",
+    "tue": "09:00-17:30",
+    "wed": "09:00-17:30",
+    "thu": "09:00-19:00",
+    "fri": "09:00-17:30",
+    "sat": "09:00-13:00",
+    "sun": "Closed"
+  },
+  "special_hours": [],
+  "description_approved": "",
+  "attributes_confirmed_true": [],
+  "opening_date": "",
+  "profile_status": "claimed-verified",
+  "profile_status_checked_date": "",
+  "review_count": 128,
+  "average_rating": 4.8,
+  "reviews_last_90_days": 14,
+  "review_figures_date": "",
+  "performance_baseline": {
+    "date_range": "",
+    "calls_taps": "",
+    "direction_requests": "",
+    "website_clicks": "",
+    "views": "",
+    "searches_top_terms": []
+  },
+  "services": [],
+  "target_searches": [
+    "dentist near me",
+    "emergency dentist Exampletown"
+  ],
+  "target_areas": [
+    "Exampletown"
+  ],
+  "competitors_observed": [],
+  "canonical_nap": {
+    "name": "SAMPLE \u2014 Brightpath Dental Studio",
+    "address": "SAMPLE \u2014 12 Example High Street, Exampletown EX1 2AB",
+    "phone": "SAMPLE \u2014 01632 960 000"
+  },
+  "owner_approvals_needed": []
+}

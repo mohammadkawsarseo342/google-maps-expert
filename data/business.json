@@ -1,0 +1,51 @@
+{
+  "_note": "Fill with REAL facts confirmed by the owner. Empty = not checked. Never invent values. One copy per business location.",
+  "business_name_real_world": "",
+  "business_type": "storefront | service-area | hybrid | not checked",
+  "address_shown_publicly": "",
+  "base_address_if_service_area": "",
+  "service_areas": [],
+  "primary_phone": "",
+  "additional_phones": [],
+  "website_url": "",
+  "location_page_url": "",
+  "primary_category": "",
+  "additional_categories": [],
+  "regular_hours": {
+    "mon": "",
+    "tue": "",
+    "wed": "",
+    "thu": "",
+    "fri": "",
+    "sat": "",
+    "sun": ""
+  },
+  "special_hours": [],
+  "description_approved": "",
+  "attributes_confirmed_true": [],
+  "opening_date": "",
+  "profile_status": "claimed-verified | unclaimed | suspended | duplicate-suspected | not checked",
+  "profile_status_checked_date": "",
+  "review_count": "",
+  "average_rating": "",
+  "reviews_last_90_days": "",
+  "review_figures_date": "",
+  "performance_baseline": {
+    "date_range": "",
+    "calls_taps": "",
+    "direction_requests": "",
+    "website_clicks": "",
+    "views": "",
+    "searches_top_terms": []
+  },
+  "services": [],
+  "target_searches": [],
+  "target_areas": [],
+  "competitors_observed": [],
+  "canonical_nap": {
+    "name": "",
+    "address": "",
+    "phone": ""
+  },
+  "owner_approvals_needed": []
+}

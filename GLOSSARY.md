@@ -1,0 +1,21 @@
+# Glossary — plain English
+
+- **Google Business Profile (GBP):** the free business listing shown on Google Search and Maps. Formerly Google My Business.
+- **Map Pack / Local Pack:** the map plus (usually) three business listings shown for local searches. "Top 3" means appearing in those three — nobody can guarantee it.
+- **Relevance:** how well a profile matches what was searched. Google-named local factor; driven by complete accurate info and categories.
+- **Distance:** how far the business is from the searcher or the place named in the search. Google-named factor; largely unchangeable.
+- **Prominence:** how well known a business is — Google links it to web presence such as links and review count/ratings. Google-named factor; built over time.
+- **Primary category:** the single most specific category describing what the business IS. Google says categories affect local ranking.
+- **Service-area business (SAB):** travels to customers (plumber, cleaner). Hides its base address publicly, lists service areas (guidance: within ~2 hours' drive, up to 20).
+- **NAP:** Name, Address, Phone — kept identical across GBP, website and citations.
+- **Citation:** a mention/listing of the business NAP on another site (Apple Business Connect, Bing Places, directories).
+- **Review gating:** screening customers so only happy ones are sent to Google. Prohibited by Google; the FTC says it can violate the FTC Act.
+- **Incentivised review:** a review given for a reward. Google bans rewards for reviews entirely; the FTC rule (16 CFR Part 465, effective 21 Oct 2024) bans incentives conditioned on sentiment, plus fake reviews, undisclosed insider reviews and suppression.
+- **Review velocity:** how steadily new reviews arrive. Steady beats bursts.
+- **Performance report:** GBP metrics — views, searches, calls (taps on the call button, not connected calls), direction requests, website clicks, bookings where enabled.
+- **Soft / hard suspension:** soft = profile live but uneditable pending appeal; hard = profile not live. Fix violations first, then appeal once with matching evidence; never create a replacement profile.
+- **Duplicate profile:** a second profile for the same business location. One profile per location; duplicates risk suspension.
+- **Redressal / report flow:** Google's channels to report policy violations (fake locations, keyword-stuffed names, fake reviews) with evidence.
+- **Doorway pages:** near-identical location pages swapping only the town name. Avoid; publish fewer, genuinely useful local pages.
+- **Removed features:** GBP chat + call history ended 31 July 2024; Q&A API discontinued 3 Nov 2025 with public Q&A being replaced by AI answers; free GBP websites shut down in 2024. Plans built on these are out of date.
+- **Not checked:** this pack's honest label for anything not verified from supplied data or a dated observation. It is a valid answer; guessing is not.
